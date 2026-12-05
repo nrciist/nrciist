@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://nrciist.straw.page/">straw</a>  ㅤ <a href="https://nrsc1o.carrd.co">carrd</a>  
+</p>  ㅤ  <a href="https://novascomission.straw.page/">comms</a>  
 </p>
 
 
